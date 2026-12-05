@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pre-dotfiles
+*.pre-dotfiles/
+/.dotfiles/
+
+# Local credentials
+/config/fish/api.enc
+
+# Generated Fcitx state
+config/fcitx/config/conf/cached_layouts
+config/fcitx/config/conf/notifications.conf

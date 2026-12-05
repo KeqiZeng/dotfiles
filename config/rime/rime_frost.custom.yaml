@@ -1,0 +1,26 @@
+# 白霜全拼用户补丁
+# encoding: utf-8
+
+patch:
+  schema/name: 全拼·白霜
+
+  custom_phrase/user_dict: custom_phrase_ketch
+  custom_phrase/initial_quality: 1
+
+  # 仅保留《通用规范汉字表》8105 字以内的汉字候选。
+  engine/filters/+:
+    - lua_filter@*common_charset_filter
+
+  switches:
+    - name: full_shape
+      reset: 0
+      states: [ 半角, 全角 ]
+    - name: emoji
+      reset: 0
+      states: [ 💀, 😄 ]
+    - name: chinese_english
+      reset: 0
+      states: [ 翻译关, 翻译开 ]
+    - name: pin_cand
+      reset: 1
+      states: [ 固顶关, 固顶开 ]

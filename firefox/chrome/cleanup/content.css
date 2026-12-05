@@ -1,0 +1,5 @@
+@-moz-document url-prefix("about:preferences") {
+    #category-passwords-autofill {
+        display: none !important;
+    }
+}

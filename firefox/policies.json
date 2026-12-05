@@ -1,0 +1,31 @@
+{
+  "policies": {
+    "DisableTelemetry": true,
+    "DisableFirefoxStudies": true,
+    "DisableRemoteImprovements": true,
+    "IPProtectionAvailable": false,
+    "PasswordManagerEnabled": false,
+    "AutofillAddressEnabled": false,
+    "AutofillCreditCardEnabled": false,
+
+    "SearchEngines": {
+      "Default": "DuckDuckGo"
+    },
+
+    "Preferences": {
+      "browser.discovery.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+
+      "browser.crashReports.unsubmittedCheck.autoSubmit2": {
+        "Value": true,
+        "Status": "locked"
+      }
+    },
+
+    "UserMessaging": {
+      "FirefoxLabs": false
+    }
+  }
+}

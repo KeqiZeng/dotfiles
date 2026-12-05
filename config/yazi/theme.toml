@@ -1,0 +1,7 @@
+# : Flavor {{{
+
+[flavor]
+dark = "catppuccin-mocha"
+# dark = "tokyo-night"
+
+# : }}}

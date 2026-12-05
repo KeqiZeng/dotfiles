@@ -1,0 +1,28 @@
+/* =========================
+ * Hamburger menu
+ * ========================= */
+
+/* Passwords */
+#appMenu-passwords-button,
+
+/* Extensions and Themes */
+#appMenu-extensions-themes-button,
+
+/* Extensions - alternate/new menu entry */
+#appMenu-unified-extensions-button,
+
+/* More Tools */
+#appMenu-more-button2 {
+    display: none !important;
+}
+
+
+/* =========================
+ * Customize Toolbar
+ * ========================= */
+
+/* Passwords */
+#logins-button,
+#wrapper-logins-button {
+    display: none !important;
+}

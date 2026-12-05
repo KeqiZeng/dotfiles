@@ -1,0 +1,24 @@
+# Rime table
+# coding: utf-8
+#@/db_name	custom_phrase_ketch.txt
+#@/db_type	tabledb
+#
+# Text<Tab>code<Tab>weight
+
+·	dian	100
+·	dm	100
+α	alpha	100
+β	beta	100
+γ	gamma	100
+δ	delta	100
+ε	epsilon	100
+θ	theta	100
+λ	lambda	100
+μ	mu	100
+π	pi	100
+ρ	rho	100
+σ	sigma	100
+τ	tau	100
+φ	phi	100
+ψ	psi	100
+ω	omega	100
